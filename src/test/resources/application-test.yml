@@ -1,0 +1,30 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:testdb;MODE=PostgreSQL;DB_CLOSE_DELAY=-1;DATABASE_TO_UPPER=false;NON_KEYWORDS=USER
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: none # Let Flyway handle schema creation
+    database-platform: org.hibernate.dialect.H2Dialect
+  flyway:
+    enabled: true
+    baseline-on-migrate: true
+  cache:
+    type: simple
+  h2:
+    console:
+      enabled: false
+
+logging:
+  level:
+    root: WARN
+    com.company.shop: DEBUG
+    org.springframework.web: DEBUG
+
+app:
+  jwt:
+    secret: D3FJr8kA2QyX7N0tS4ZC1P5HLMVdEw9B6aUOmRsiWcKxYp
+    expiration-ms: 86400000
+
