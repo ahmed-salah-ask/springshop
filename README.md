@@ -1,7 +1,5 @@
-# Backend Interview Assignment - Revised Implementation Plan
+# Shop Order Spring Application
 **Author:** Ahmed Salah  
-**Status:** Pre-Implementation Review
-
 ## Executive Summary
 Spring Boot 3 / Java 17 backend with Docker Compose orchestration (Postgres + Redis), H2 profile for fast local runs, JWT security, Chain of Responsibility discount system, comprehensive testing.
 
@@ -487,10 +485,9 @@ public class GlobalExceptionHandler {
 
 ## 15. Running Project
 
-1. **Make Sure docker is installed:** 
-   
-
-2. **use the following command to run the project :** docker compose up -d --build
-
-3. **Check the attached collection in the repo ( Shop-API.postman_collection.json) for postman consumption** 
-4. **Stop Project:** docker compose down -v 
+1. **Make Sure docker & docker-compose are installed:**    
+2. **in the base project folder,use the following command to run the project :** docker compose up -d --build .
+3. **browse** : http://localhost:8080/swagger-ui/index.html to see the swagger endpoints.
+4. ** You may also Check and use the attached collection in the repo ( Shop-API.postman_collection.json) for postman consumption**  :
+ import the collection in the postman and replace baseUrl with : http://localhost:8080 to start consuming the collection.
+5. **You may stop the project by running:** docker compose down -v 
