@@ -483,6 +483,15 @@ public class GlobalExceptionHandler {
 
 ---
 
+## Roles in the System
+
+The application defines three roles (defined in `Role` enum):
+- **ADMIN**: Full access to all resources, including product management
+- **PREMIUM**: Premium users with access to special discounts
+- **USER**: Standard users with basic access
+
+Note: The database seeds three users: **`admin`**, **`premium`**, and **`user`**, all with password **`password123`**.
+
 ## 15. Running Project
 
 1. **Make Sure docker & docker-compose are installed:**    
@@ -490,4 +499,6 @@ public class GlobalExceptionHandler {
 3. **browse** : http://localhost:8080/swagger-ui/index.html to see the swagger endpoints.
 4. ** You may also Check and use the attached collection in the repo ( Shop-API.postman_collection.json) for postman consumption**  :
  import the collection in the postman and replace baseUrl with : http://localhost:8080 to start consuming the collection.
-5. **You may stop the project by running:** docker compose down -v 
+
+6. use the pre-generated users in the **Roles in the System** section above to consume the endpoints.
+7. **You may stop the project by running:** docker compose down -v .
